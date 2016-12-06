@@ -1,1 +1,1 @@
-This wiki will contain useful resources, tutorials, tips and tricks
+This wiki minutes the monthly meetings at Moorabbin HQ, as well as learnings accumulated during the process of discovery and experimentation.
