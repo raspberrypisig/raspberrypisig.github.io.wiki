@@ -4,3 +4,4 @@
 * CentOS
 * OpenELEC
 * Kali Linux
+* Octopi
