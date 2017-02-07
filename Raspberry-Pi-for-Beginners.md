@@ -2,4 +2,6 @@
 
 [Projects](https://www.raspberrypi.org/resources/learn/)
 
+[Getting Started](https://www.raspberrypi.org/learning/software-guide/)
+
 [Back Issues for MagPi Magazine](https://www.raspberrypi.org/magpi/issues/)
