@@ -3,3 +3,4 @@
 * OpenWRT
 * CentOS
 * OpenELEC
+* Kali Linux
