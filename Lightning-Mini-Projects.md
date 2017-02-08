@@ -8,3 +8,9 @@
 * create a username/password generator
 * validate credit card numbers
 * draw graphs of temperature data using highcharts.js
+* Try an alternative OS to raspbian/NOOBS:
+  - openwrt
+  - centos
+  - Ubuntu Mate
+  - Kali Linux
+  - RTAndroid (extremely difficult setup)
