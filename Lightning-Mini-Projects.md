@@ -1,4 +1,7 @@
-* Access the current weather info
+* Measure temperature using temperature sensor and A-to-D converter
 * Traffic Lights (one-set or two-set of traffic lights)
 * 2-floor elevator simulator
-* smartphone-connected door lock (https://www.raspberrypi.org/blog/#smartphone-connected-door-lock)
+* garage door simulator
+* control a solid-state relay from raspberry pi
+* store IOT data in the cloud
+* store and retrieve IOT data from database
