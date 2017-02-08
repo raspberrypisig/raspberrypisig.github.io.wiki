@@ -5,3 +5,6 @@
 * control a solid-state relay from raspberry pi
 * store IOT data in the cloud
 * store and retrieve IOT data from database
+* create a username/password generator
+* validate credit card numbers
+* draw graphs of temperature data using highcharts.js
