@@ -9,3 +9,5 @@
 [Back Issues for MagPi Magazine](https://www.raspberrypi.org/magpi/issues/)
 
 [Linux Fundamentals](https://www.raspberrypi.org/documentation/linux/)
+
+[Beginner A to Z](https://github.com/wtsxDev/Raspberry-Pi)
