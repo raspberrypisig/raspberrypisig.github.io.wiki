@@ -1,0 +1,1 @@
+https://elinux.org/R-Pi_Troubleshooting
